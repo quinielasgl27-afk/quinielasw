@@ -1,0 +1,351 @@
+*{
+box-sizing:border-box;
+-webkit-tap-highlight-color:transparent;
+}
+
+html,body{
+
+margin:0;
+padding:0;
+width:100%;
+min-height:100%;
+
+font-family:'Segoe UI',Arial,sans-serif;
+color:#fff;
+text-align:center;
+
+background-color:#223d0a;
+
+background-image:url("https://i.imgur.com/rQFaoGw.png");
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+background-attachment:fixed;
+
+}
+
+.app{
+
+width:95%;
+max-width:600px;
+margin:20px auto;
+padding:24px;
+
+background:rgba(2,50,73,0.65);
+
+border-radius:26px;
+
+box-shadow:0 0 40px rgba(142,221,6,0.75);
+
+backdrop-filter:blur(10px);
+
+}
+
+.logo{
+
+width:200px;
+max-width:80%;
+margin-bottom:12px;
+
+}
+
+.frase-logo{
+
+font-size:1em;
+opacity:.85;
+margin-bottom:12px;
+
+}
+
+h2{
+
+margin:10px 0;
+font-weight:800;
+
+}
+
+/* ESTADO */
+
+#estadoJuego{
+
+margin-top:12px;
+padding:10px;
+
+border-radius:14px;
+
+font-weight:bold;
+
+background:rgba(255,255,255,.1);
+
+}
+
+#precioActual{
+
+margin-top:6px;
+
+font-size:1.2em;
+
+color:#f1c40f;
+
+font-weight:bold;
+
+}
+
+/* PARTIDOS ESTILO QUINIELA */
+
+.partido{
+
+display:grid;
+
+grid-template-columns:40px 1fr 40px 1fr 40px;
+
+align-items:center;
+
+gap:8px;
+
+margin:10px 0;
+
+padding:12px;
+
+border-radius:14px;
+
+background:rgba(200,210,14,.14);
+
+}
+
+.partido span{
+
+font-size:14px;
+text-align:center;
+
+}
+
+.partido .botones{
+
+display:contents;
+
+}
+
+.partido button{
+
+height:40px;
+width:40px;
+
+border-radius:10px;
+
+border:none;
+
+font-weight:bold;
+
+cursor:pointer;
+
+}
+
+/* COLORES BOTONES */
+
+.partido button:nth-child(1){
+
+background:#1db954;
+
+}
+
+.partido button:nth-child(2){
+
+background:#f1c40f;
+color:#000;
+
+}
+
+.partido button:nth-child(3){
+
+background:#e74c3c;
+
+}
+
+button.seleccionado{
+
+background:linear-gradient(135deg,#0d6efd,#6610f2)!important;
+
+color:#fff!important;
+
+box-shadow:0 0 15px rgba(241,196,15,.9);
+
+transform:scale(1.1);
+
+}
+
+/* INPUTS */
+
+input{
+
+width:92%;
+max-width:420px;
+
+padding:14px;
+
+margin:10px 0;
+
+border-radius:14px;
+
+border:none;
+
+font-size:1em;
+
+}
+
+/* BOTONES */
+
+.acciones{
+
+margin:20px 0;
+
+}
+
+.acciones button{
+
+width:92%;
+
+max-width:420px;
+
+margin:8px auto;
+
+display:block;
+
+padding:14px;
+
+border-radius:14px;
+
+border:none;
+
+font-weight:bold;
+
+background:linear-gradient(135deg,#1db954,#159f46);
+
+}
+
+.acciones button:nth-child(2){
+
+background:linear-gradient(135deg,#3498db,#1f78b4);
+
+}
+
+.acciones button:nth-child(3){
+
+background:linear-gradient(135deg,#e67e22,#c7630f);
+
+}
+
+.acciones button:nth-child(4){
+
+background:linear-gradient(135deg,#e74c3c,#c0392b);
+
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+
+display:block;
+
+width:92%;
+
+max-width:420px;
+
+margin:22px auto;
+
+padding:16px;
+
+border-radius:20px;
+
+font-weight:bold;
+
+text-decoration:none;
+
+background:linear-gradient(135deg,#25d366,#1ebe5d);
+
+}
+
+/* TABLA */
+
+.tabla-container{
+
+overflow-x:auto;
+
+margin-top:26px;
+
+}
+
+.tabla-registros{
+
+width:100%;
+
+border-collapse:collapse;
+
+font-size:.9em;
+
+}
+
+.tabla-registros th,
+.tabla-registros td{
+
+padding:8px;
+
+border:1px solid rgba(255,255,255,.2);
+
+}
+
+.tabla-registros th{
+
+background:rgba(6,77,55,.9);
+
+}
+
+.total{
+
+font-size:1.2em;
+
+margin-top:16px;
+
+}
+
+#totalP{
+
+color:#f1c40f;
+font-weight:bold;
+
+}
+
+/* MOBILE */
+
+@media (max-width:600px){
+
+body{
+background-attachment:scroll;
+}
+
+.partido{
+
+grid-template-columns:35px 1fr 35px 1fr 35px;
+
+}
+
+.partido button{
+
+width:35px;
+height:35px;
+
+}
+
+.logo{
+
+width:160px;
+
+}
+
+.frase-logo{
+
+font-size:.9em;
+
+}
+
+}
